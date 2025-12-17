@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lissajous/Lissajous.vcxproj" Id="f2ca5c93-1b94-495c-8e09-a8fc07ed38ff" />
+</Solution>
